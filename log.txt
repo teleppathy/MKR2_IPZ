@@ -1,0 +1,2 @@
+login | AuthModule: Користувач Viktoriia авторизувався
+access_error | AuthModule: Помилка доступу для ffff
